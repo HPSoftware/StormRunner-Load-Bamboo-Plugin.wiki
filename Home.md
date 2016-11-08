@@ -9,6 +9,7 @@ You will need to configure the following fields:
 * Define test time out duration (minutes) - Relevant only when Synchronous Execution parameter is checked. Once the task have reached the specified timeout duration, the task control will return to the plan with a timeout error message
 * Username - HPE SaaS account username
 * Password - HPE SaaS account password
+
 Below you can see the configure task parameter screenshot:
  
 
