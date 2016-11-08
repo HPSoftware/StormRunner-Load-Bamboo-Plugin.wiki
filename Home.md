@@ -12,7 +12,7 @@ You will need to configure the following fields:
 
 Below you can see the configure task parameter screenshot:
  
-
+![](https://github.com/HPSoftware/StormRunner-Load-Bamboo-Plugin/blob/master/srl-plugin-configuration.png)
 Afterwards you will run the plan and the task will be executed as part of it.
 You will be able to see the task progress in the UI:
  
