@@ -24,6 +24,6 @@ FAILED, PASSED.
 The task will be considered as failure in case one of the following statuses occurred:
 SYSTEM_ERROR, HALTED, STOPPED
 
-See Use the Bamboo Plugin on the page below:</b>
+See Use the Bamboo Plugin on the page below:</br>
 http://hpe-stormqa.s3.amazonaws.com/en/Latest/Content/Storm/t_JenkinsIntegration.htm
 
