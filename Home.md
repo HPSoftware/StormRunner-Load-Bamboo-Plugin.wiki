@@ -16,7 +16,7 @@ Below you can see the configure task parameter screenshot:
 Afterwards you will run the plan and the task will be executed as part of it.
 You will be able to see the task progress in the UI:
  
-
+![](https://github.com/HPSoftware/StormRunner-Load-Bamboo-Plugin/blob/master/srl-plugin-run-example.png)
 The task will be considered as a success (failed or passed) in case one of the following statuses occurred:
 FAILED, PASSED.
 The task will be considered as failure in case one of the following statuses occurred:
