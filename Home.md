@@ -1,6 +1,7 @@
 The plugin is a custom task developed in HPE for integrating the bamboo CI/CD process to HPE Storm runner Load (SRL) capabilities.
-The plugin allows the users who have an account for SRL in HPE SaaS to run tests as part of their CI/CD process.
-After you deploy the plugin in your Bamboo server you can now add new task to one of your jobs, and run it as part of the CI/CD.
+The plugin allows the users who have an account for SRL in HPE SaaS, to run tests as part of their CI/CD process.
+After you deploy the plugin in your Bamboo server, you can now add new task to one of your jobs and run it as part of the CI/CD.
+
 You will need to configure the following fields:
 * Tenant ID – Tenant ID in SRL
 * Project ID – The project ID in SRL
