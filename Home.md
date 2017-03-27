@@ -1,4 +1,4 @@
-The plugin is a custom task developed in HPE for integrating the bamboo CI/CD process to HPE [StormRunner Load](http://www8.hp.com/us/en/software-solutions/stormrunner-load-agile-cloud-testing/) (SRL) capabilities.
+The plugin is a custom task developed in HPE for integrating the bamboo CI/CD process to HPE [StormRunner Load](https://saas.hpe.com/en-us/software/stormrunner-load) (SRL) capabilities.
 The plugin allows the users who have an account for SRL in HPE SaaS, to run tests as part of their CI/CD process.
 After you deploy the plugin in your Bamboo server, you can now add new task to one of your jobs and run it as part of the CI/CD.
 
@@ -25,5 +25,5 @@ The task will be considered as failure in case one of the following statuses occ
 SYSTEM_ERROR, HALTED, STOPPED
 
 See Use the Bamboo Plugin on the page below:<br></br>
-http://hpe-stormqa.s3.amazonaws.com/en/Latest/Content/Storm/t_JenkinsIntegration.htm
+http://stormhelp.saas.hpe.com/en/2.3/Content/Storm/OpenSourceTools.htm#hp-minitoc-item-0
 
