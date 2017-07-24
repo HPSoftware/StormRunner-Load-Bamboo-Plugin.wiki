@@ -21,6 +21,4 @@ You will be able to see the task progress in the UI:
 
 The build will be marked as Success or Failed according to the test run result.
 
-See Use the Bamboo Plugin on the page below:
-
-http://stormhelp.saas.hpe.com/en/2.3/Content/Storm/OpenSourceTools.htm#hp-minitoc-item-0
+See [Use the Bamboo Plugin](http://stormhelp.saas.hpe.com/en/latest/Content/Storm/OpenSourceTools.htm).
